@@ -1,0 +1,10 @@
+sig 3045022100ba20542a1f6f160f0bfe1cfcca85387e2ec61f7b72a8dda141537da8a823ad7602205284b72176661f8f8a14f0e2da31cbe1d145f62e14b3c3343e29888634602d82
+tamapoke 1
+build 2
+from 1
+version 2026.12.22b
+app 2467808 69f77d38746ffa98f4f0cd1ed8abb99a5ece16fdae69d6eff3be00b65286b08b app-2.bin
+maps 1844419 d11a7eec91ae1c1be71733915ff79a0368377e2da2575689a1e7bdad9924c7b8 maps-d11a7eec91ae.bin
+card 110461 a5221c4996e82044800230609cb183669be3a7ed6aa94f799c480e4ebf264e3d /art/home.pak card/home-a5221c4996e8.pak
+card 42057 ac65ce58935bffb49ea0f6b3bee38daffe5551107322f98c0ccb848063de2222 /art/play.pak card/play-ac65ce58935b.pak
+note The first update over Wi-Fi: 32 friends, pictures for what comes next
