@@ -56,6 +56,7 @@ generator, then reduced to a small pixel palette.
 | Arcade with harder levels of the mini games (`arcade.*`, written anew) | ideas from [Boutsss/TamaPokeLANExp](https://github.com/Boutsss/TamaPokeLANExp), [JacobDevine/TamaPoke](https://github.com/JacobDevine/TamaPoke) and [codester00/TamaPokeLAN](https://github.com/codester00/TamaPokeLAN) (all MIT) |
 | Letters from a parent on the memory card (`letters.*`, `letterdraw.h`, `letters_ui.ino`, written anew) | idea and shape of the file from [ryanc2811/tamapoke](https://github.com/ryanc2811/tamapoke) (CC BY-NC-SA 4.0) |
 | Pictures of Kalos, Alola, Galar and Paldea for the first choice and the starter chapter (`tools/make_region_maps.py`, `tools/region_art`) | drawn for this version, 2026-12-22, CC BY-NC-SA 4.0 like the rest. No official picture was traced, copied or recolored. Official pictures were looked at only to see what each region is known for. The small props in them (trees, lamps, flowers, jars) are cut from the travel maps of the base version |
+| Holiday pictures (`art/holiday.tgf`, `art/winter.hsc`, `tools/holidays`) | original pixel art made for this project, 2026-12-22, drawn by code written with Claude, CC BY-NC-SA 4.0 like the rest. No third-party material |
 | Pictures of the other five regions there | travel maps of the base version (CC BY-NC-SA 4.0), unchanged: Sail Village, Yawn Woods, Swing Ferry, Slide Town, Water Chess |
 
 TamaPoke's own code (firmware and tools) is original work.

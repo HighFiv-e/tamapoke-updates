@@ -1,10 +1,12 @@
-sig 304502203af70b3ca8b0a6633567715a06f18b6073cbfcc60cc3e46138eac7b0fb3ba825022100bbd5ce6d8fc5c081e67f41c153d9ca17e3ea22ecb2418664ed894515ebc077fa
+sig 304402205570dbaf940277eece171fafe2bf9efbfb3270dcbdf19c643b66612498af4fee0220359b912aadcc7004b38a7d02fc06014358b3ca93d3d1038936fc98d478370008
 tamapoke 1
-build 12
+build 13
 from 1
-version 2026.12.22f
-app 2702752 7d8fdd7bccd404e91a137590122996ba2b82d703bb1531d86bf21b7dedc3adba app-12.bin
+version 2026.12.22g
+app 2749984 6af97a2ed364e8b0c982c016a599d854655adbcbb5a10e6cb2f53aae34c074a2 app-13.bin
 maps 1844419 d11a7eec91ae1c1be71733915ff79a0368377e2da2575689a1e7bdad9924c7b8 maps-d11a7eec91ae.bin
 card 110461 a5221c4996e82044800230609cb183669be3a7ed6aa94f799c480e4ebf264e3d /art/home.pak card/home-a5221c4996e8.pak
 card 42057 ac65ce58935bffb49ea0f6b3bee38daffe5551107322f98c0ccb848063de2222 /art/play.pak card/play-ac65ce58935b.pak
-note Eggs live in the hatchery, new moments in the yard
+card 377167 632eaa8c0e3b1c4442f5ca33d77af0e236815294ba021962e6af6258106c8de6 /art/holiday.tgf card/holiday-632eaa8c0e3b.tgf
+card 325750 443d04ca84c35951f573b9dfa978a4d1c59563b34c71e61be1e0794e9910ecc7 /art/winter.hsc card/winter-443d04ca84c3.hsc
+note Winter Lights: a snow globe with a shelf and two stories
