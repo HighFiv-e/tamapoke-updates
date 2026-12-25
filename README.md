@@ -6,7 +6,8 @@ A device reads `latest.txt` over Wi-Fi, checks its signature and then takes the 
 
 - **Non-commercial.** Not for sale, not affiliated with or endorsed by Nintendo, Game Freak or The Pokémon Company.
 - **Licence:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0, with MIT parts. See [LICENSE](LICENSE).
-- **Changed from the original** in December 2026: among others regions to start in, battles, chores and letters, a journal, and updates over Wi-Fi.
+- **Changed from the original** in December 2026: among others regions to start in, battles, chores and letters, a journal, holidays, gifts, raids, new pictures, and updates over Wi-Fi.
+- **What is new:** [NOTES.md](NOTES.md).
 - **Who made what:** [CREDITS.md](CREDITS.md).
 - **Libraries inside the program:** Arduino core for ESP32 (LGPL 2.1) and ESP-IDF (Apache 2.0) by Espressif, and the ones in
   [licenses](licenses). Their source code is public:

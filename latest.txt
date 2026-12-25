@@ -1,12 +1,65 @@
-sig 304402205570dbaf940277eece171fafe2bf9efbfb3270dcbdf19c643b66612498af4fee0220359b912aadcc7004b38a7d02fc06014358b3ca93d3d1038936fc98d478370008
+sig 3045022100d6561027aa75578f3c8aa560ae044b4dbb749fdbb4793e895d2b8db3f4d0dab90220273cff1dbd00af53739a8a2e7995d3c07845883451b7aa216acd8d1913a7d932
 tamapoke 1
-build 13
+build 18
 from 1
-version 2026.12.22g
-app 2749984 6af97a2ed364e8b0c982c016a599d854655adbcbb5a10e6cb2f53aae34c074a2 app-13.bin
+version 2026.12.24b
+app 3257536 ed63c31f46e4c889ee36cb89e65bdcc04ee5776da263159ed3791d464aa7a5ad app-18.bin
 maps 1844419 d11a7eec91ae1c1be71733915ff79a0368377e2da2575689a1e7bdad9924c7b8 maps-d11a7eec91ae.bin
 card 110461 a5221c4996e82044800230609cb183669be3a7ed6aa94f799c480e4ebf264e3d /art/home.pak card/home-a5221c4996e8.pak
 card 42057 ac65ce58935bffb49ea0f6b3bee38daffe5551107322f98c0ccb848063de2222 /art/play.pak card/play-ac65ce58935b.pak
 card 377167 632eaa8c0e3b1c4442f5ca33d77af0e236815294ba021962e6af6258106c8de6 /art/holiday.tgf card/holiday-632eaa8c0e3b.tgf
 card 325750 443d04ca84c35951f573b9dfa978a4d1c59563b34c71e61be1e0794e9910ecc7 /art/winter.hsc card/winter-443d04ca84c3.hsc
-note Winter Lights: a snow globe with a shelf and two stories
+card 13107 bc8436c8fb0e7391edf3933f83dc4c7869abdecd9399f1482679a30c0a2da99d /art/back2a.pak card/back2a-bc8436c8fb0e.pak
+card 12169 ed5b6d0df9e0fed1df95b11ecdc2c13b0a0dd681144e0318a90e214464773363 /art/back2b.pak card/back2b-ed5b6d0df9e0.pak
+card 19561 7b0a59ad15c147b7a844a877e827769293a33a82cf64db128e0fb46791228d47 /art/back2c.pak card/back2c-7b0a59ad15c1.pak
+card 17155 8ee994334e008a13249415f18d429bff11f7cc89b8f5bf1ececea4728e363018 /art/back2d.pak card/back2d-8ee994334e00.pak
+card 16056 4e48fae0dc00e7fd1eb8b2cd0138982c6452bcacf202666257c3cf447816570d /art/back2e.pak card/back2e-4e48fae0dc00.pak
+card 14669 c4fe60607ff6d57380879a4342f61f771118906bf5f62bf17f750b323612bb04 /art/back2f.pak card/back2f-c4fe60607ff6.pak
+card 31717 49977b9a0fc23dd535819c9dc270e2146701c2556845ed538431006962b89a0d /art/frames2.pak card/frames2-49977b9a0fc2.pak
+card 29783 ea9f193b2d235c9baead0a3f227691cc88e930b5f821c3465de45ed4f57a1326 /art/halls2.pak card/halls2-ea9f193b2d23.pak
+card 35529 b2c896b7e3f13954bd5d3d04a360fe6dec10ec78f3d0e105f11a1a6ae0f5116d /art/hatchery2.pak card/hatchery2-b2c896b7e3f1.pak
+card 9033 cbc08cdd4275e8a04be08607267ec564a57967838d116c4b54249b136b7b39d8 /art/houses2.pak card/houses2-cbc08cdd4275.pak
+card 29377 d0eb6fb4bc7acf57eea94fc32e002f9f731b765a7426e049688e57ab35a7821f /art/library2.pak card/library2-d0eb6fb4bc7a.pak
+card 25535 7eacf6b940f2c008fa4cb8ccea6e1015678183d4a4650bbddb0f65269c5d5e4e /art/pieces2.pak card/pieces2-7eacf6b940f2.pak
+card 14082 1946f921d7d16671a75abbc610e1b9ccac583d1dd8eeddc91ad7606497640cc4 /art/regions2a.pak card/regions2a-1946f921d7d1.pak
+card 14113 a5772c5a1addc76a55f4f447ac38f37f66bbcc22fd6b17393f8e5fdc5bc1c25a /art/regions2b.pak card/regions2b-a5772c5a1add.pak
+card 13396 a2e1c02c50ed7e51164fa53d39185e525900f47a1ca0b7ef9ffa648de22fe989 /art/regions2c.pak card/regions2c-a2e1c02c50ed.pak
+card 36248 775502e540c506dec2c070c4b7a78b26388a79649214661edd52c74b87ff15ca /art/room2a.pak card/room2a-775502e540c5.pak
+card 37891 756355abac76cdc7bb55bde8d70578d23d5527eeb9a424db68c6fa853c87a825 /art/room2b.pak card/room2b-756355abac76.pak
+card 37681 7a3b292149c1947cec1bdc3ab434437bfea54ab2cc2206db9b693da5445bcb37 /art/room2c.pak card/room2c-7a3b292149c1.pak
+card 33097 6fd0ffeaa6707dfa787c2dd55da84fba9641ffa59479cd05e1460e4caeb8a9bd /art/room2d.pak card/room2d-6fd0ffeaa670.pak
+card 24601 cc4432171858f81e103b116cda5a75ec1b00b6cbcf364b606ce830db272604d8 /art/stickers2.pak card/stickers2-cc4432171858.pak
+card 17609 62d2c901bd648c4ad2997d2739790614e0b64813c2e5e80cb9f492f6cc8bb8e0 /art/things2.pak card/things2-62d2c901bd64.pak
+card 42644 c89f003d9c7b68de5118c2b80a07992102defef14380fb6b849d0b17b6c87dd8 /art/trail2.pak card/trail2-c89f003d9c7b.pak
+card 43798 5ef1b1bf35a82ce99311ec9cc9355a325044494de6636ccdef827432383f09cd /art/village2.pak card/village2-5ef1b1bf35a8.pak
+card 40176 fc14074ba59e1c896f10918e07e9f1bfbdf6a3265728cd25df4c53892d95265e /art/birthday.hsc card/birthday-fc14074ba59e.hsc
+card 36092 17dbedfc3438752e8f7ab75575546e4a6d88d2767d1dfe85a8d328760f55fdce /art/boats.hsc card/boats-17dbedfc3438.hsc
+card 38604 e457144aeab7a0d9ea282d8b91f66924287ffaf222ad5ea99de96ab9f0841ff6 /art/clover.hsc card/clover-e457144aeab7.hsc
+card 40271 844f5cf2de7826cf1f1c941cc441b8d4b4e7e60afd05e7ef8b32d350ffa4ee49 /art/diwali.hsc card/diwali-844f5cf2de78.hsc
+card 35650 c603bbd6c2aae5dbbec09f3b715dc115dad6347548df01274800e469276a238e /art/earth.hsc card/earth-c603bbd6c2aa.hsc
+card 39998 4e348bfe3147076330c0ec2b2f35cb94d7688b42dbaff2d3d626fd0b78993ef4 /art/easter.hsc card/easter-4e348bfe3147.hsc
+card 35974 d3751edbf8157c3d49f009089ed863501b7b38682815c3e8ea19767a3f9c1c72 /art/father.hsc card/father-d3751edbf815.hsc
+card 35014 ebf62432f3d63aa6cf731049e390b9c9bef44eff0e1d009f259a541b15f85340 /art/fools.hsc card/fools-ebf62432f3d6.hsc
+card 32947 c2b7af1c6766c97984e85a9afee54fcfd169497a9bd1a5e873d1863bdc0ff99d /art/halloween.hsc card/halloween-c2b7af1c6766.hsc
+card 41232 d8375caa700a029457b02555afa704cb8bdbe7802fcc11cdd73df6f5d5b7c35c /art/july4.hsc card/july4-d8375caa700a.hsc
+card 25137 83d02c83b29344a018dd1a31158d6d3c1de01d4c3307c2f6bdcb3a17a00ffffd /art/lunar.hsc card/lunar-83d02c83b293.hsc
+card 34772 59214cb11c8e9bea83c8a8cc97dd8770441c489a1ca6d23d4dd491b23c2d1de1 /art/moon.hsc card/moon-59214cb11c8e.hsc
+card 34414 785286d5bc9a7f07a3920c42254f74751d0e68a5394012e4bf80f23aea568d4e /art/mother.hsc card/mother-785286d5bc9a.hsc
+card 37768 0d1c6ebe3af6d21d618bcf3e5e89eb8fad28a2cdf83f37394812a6155ea3f270 /art/pirate.hsc card/pirate-0d1c6ebe3af6.hsc
+card 38285 e4946b87d4d66ed2b61ee355804fe01035766757970ddf354481c697488c98a1 /art/school.hsc card/school-e4946b87d4d6.hsc
+card 34817 20eca7a75e7db8196dbf8e25eda4c27f2405c49722d5a98a89b593f18483ca4a /art/schoolout.hsc card/schoolout-20eca7a75e7d.hsc
+card 27373 844ae8f71601d3653dda320e8c75965307198803cb3e50f2a0141e4f90275653 /art/summer.hsc card/summer-844ae8f71601.hsc
+card 31982 ce5dcd766fee5e69958a1f2798d55ffa615ea38c878c442d80c25424e8446d8c /art/thanks.hsc card/thanks-ce5dcd766fee.hsc
+card 28256 ed4c5fd0bb58eef48581f2d004fb1f3244a8e25e1b4a678cebe7d1adb94340b0 /art/valentine.hsc card/valentine-ed4c5fd0bb58.hsc
+card 1463944 8960eb2e12c47a5fd1fc8776364c6a92ea0d0bcf5d5388b25c1d5c9cc5d79b90 /art/gifts.tgf card/gifts-8960eb2e12c4.tgf
+card 398052 4c6482a53ccca6722f7a10ad3c1b465f671d076d7a7c2985c3355240def163e5 /art/holiday2.tgf card/holiday2-4c6482a53ccc.tgf
+card 290792 9af194effd0373832aca6a00c875951471296f54059e9b9e2a6bf0062f06fcef /mons/bg1.bin card/bg1-9af194effd03.bin
+card 290792 e811b82a9acf98c1e5cf752bc9bf7b8b2649d9935dacaf40b550f4ed32cddbfa /mons/bg2.bin card/bg2-e811b82a9acf.bin
+card 290792 e010487cdc1a19d0aa0cd58e8e3a42008cc3f779279bd03904527c4e26b6638c /mons/bg3.bin card/bg3-e010487cdc1a.bin
+card 290792 2c0d2083fdda81830a39e94f410278bc7cfddef8b982b666ca2d66a03b3be7a2 /mons/bg4.bin card/bg4-2c0d2083fdda.bin
+card 290792 26c97761dc59b8ccb3e2ed6fb08ca5beb9d5135e5bd812f06642a7b30eb3686e /mons/bg5.bin card/bg5-26c97761dc59.bin
+card 290792 14005dfb73f21dd1214c013c4ecde6c32bd909a961b318789338ae2e1affb534 /mons/bg6.bin card/bg6-14005dfb73f2.bin
+card 290792 3848774172879dc60a008a90c055e1697236ba379fdb2202a4165020be7a6a11 /mons/bg7.bin card/bg7-384877417287.bin
+card 290792 8c721a21e1ad6a5fb6a66ff47eac691b57cf18a255870e32f28438f5c1cf9b2f /mons/bg8.bin card/bg8-8c721a21e1ad.bin
+card 290792 b9eb4424cf2c9be87c3a450702e7c6e1a9b9fb3134e4341bacd6ac3bd6276177 /mons/bg9.bin card/bg9-b9eb4424cf2c.bin
+note New simple screens, off at night, holidays, raids. Big: leave it on the cable
