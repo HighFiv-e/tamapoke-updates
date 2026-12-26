@@ -1,5 +1,21 @@
 # What is new
 
+## Update 20 (December 2026)
+
+Update 19 was never published here; everything from it is in this one.
+
+- A grown-up can give points on the device: parent menu, POINTS.
+- The battery sign is truer, and does not jump when the cable goes in or out.
+- The device now charges at 400 mA, up to 4.2 V. With a battery much smaller than 800 mAh, ask its seller first if it may be charged that fast.
+- A damaged save of a trail can no longer stop the game.
+- Fights: a very young team now has a real chance at gyms, contests, sports, holiday challengers and the first trail. Hard battles are as hard as before.
+- Battles between two devices are evened out, so young teams of any kind have about the same chance. What you raise still counts later.
+- Each of the first five battles and contests of a day pays five coins for a win and two for a loss.
+- Every Pokemon can attack from the moment it hatches, Magikarp and Abra too.
+- A battle always ends: after 45 seconds without a choice the game chooses. The last ten seconds are counted on the screen.
+- Chores: a grown-up says yes or no to each one, and can start from the tick on the child's page. Of yesterday's chores only those that still wait for an answer are listed.
+- Reading pays 5, 10 or 15 points by its length, with no limit in a day.
+
 ## Update 18 (December 2026)
 
 Updates 14 to 17 were never published here; everything from them is in this one.
