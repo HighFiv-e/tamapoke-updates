@@ -1,5 +1,15 @@
 # What is new
 
+## Update 23 (December 2026)
+
+Updates 21 and 22 were never published here; everything from them is in this one.
+
+- The buddy comes first on the farm, with a gold BUDDY tag. In the yard it stands in a gold ring.
+- To change buddy, tap another Pokemon on the farm and choose BE MY BUDDY. That button said SWAP before.
+- Fights: a Pokemon stays on the ground when it attacks, and no longer hangs in the air afterwards.
+- Fights: a Pokemon that faints sinks into the ground where it stands, and its shadow goes with it.
+- The game, the points and the Pokemon stay as they are.
+
 ## Update 20 (December 2026)
 
 Update 19 was never published here; everything from it is in this one.
